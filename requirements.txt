@@ -16,7 +16,7 @@ faiss-cpu
 langchain_chroma
 duckdb
 pandas
-openai
+langchain_google_genai
 langchain-groq
 duckduckgo_search==5.3.1b1
 pymupdf
